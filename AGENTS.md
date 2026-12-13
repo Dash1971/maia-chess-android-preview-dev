@@ -1,8 +1,8 @@
 # Dev release feed
 
-Read the canonical [Preview and Dev release instructions](https://github.com/Dash1971/maia-chess-android-preview/blob/main/docs/RELEASING.md#dev)
+Read the canonical [Preview and Dev release instructions](https://github.com/Dash1971/maia-chess-android/blob/preview/docs/PREVIEW_RELEASING.md#lighter-dev-qualification)
 and this repository's [README](README.md) before a Dev release. Build and test
-from the canonical Preview source, recording the full source SHA. This repository
+from the canonical repository's `preview` source, recording the full source SHA. This repository
 holds the release feed, not an independent source tree or build pipeline.
 
 A Dev release request includes publication here by default. Keep it lightweight:
