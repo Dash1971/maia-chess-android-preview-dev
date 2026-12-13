@@ -31,7 +31,7 @@ store publication, or published-APK re-download/verification is required.
 This repository is the Dev release feed; current source and build CI live in the
 canonical repository's `preview` branch. Historical source/release tags remain.
 
-The **Publish qualified channel** workflow finalizes an already tested draft,
-checking its canonical source, artifact and qualification hashes. It pins the
-shared canonical workflow and uses this repository's short-lived token only.
-No signing key, cross-repository PAT or Stable publication permission is added.
+Use the established operator-led publication process and original Dev signing
+host. Check the live version floor and uploaded source/artifact before publishing.
+The proposed automatic publisher is deferred; no new workflow, credential or
+sealed-report system is required.
